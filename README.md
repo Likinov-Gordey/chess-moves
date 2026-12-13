@@ -12,4 +12,4 @@ This is a Python project that calculates the possible moves for chess pieces on 
 1. Clone the repository.
 2. Run the script:
    ```bash
-   python queen-move
+   python queen.py
