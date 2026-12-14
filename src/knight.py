@@ -3,10 +3,10 @@ def knight_position(xy):
     y = 'abcdefgh'.index(xy[0])
     m = [['.'] * 8 for _ in range(8)]
 
+    m[x][y] = 'N'
     for i in range(8):
         for j in range(8):
             if i == x and j == y:
-                m[i][j] = 'N'
                 a = [(-2, -1), (-2, 1), (-1, -2), (-1, 2),
                      (1, -2), (1, 2), (2, -1), (2, 1)]
                 for k in range(len(a)):
