@@ -4,15 +4,11 @@ def knight_position(xy):
     m = [['.'] * 8 for _ in range(8)]
 
     m[x][y] = 'N'
-    for i in range(8):
-        for j in range(8):
-            if i == x and j == y:
-                a = [(-2, -1), (-2, 1), (-1, -2), (-1, 2),
-                     (1, -2), (1, 2), (2, -1), (2, 1)]
-                for k in range(len(a)):
-                    if 0 <= i + a[k][0] < 8 and 0 <= j + a[k][1] < 8:
-                        m[i + a[k][0]][j + a[k][1]] = '*'
-                break
+    a = [(-2, -1), (-2, 1), (-1, -2), (-1, 2),
+         (1, -2), (1, 2), (2, -1), (2, 1)]
+    for k in range(len(a)):
+        if 0 <= x + a[k][0] < 8 and 0 <= y + a[k][1] < 8:
+            m[x + a[k][0]][y + a[k][1]] = '*'
 
     for i in range(8):
         print(*m[i])
