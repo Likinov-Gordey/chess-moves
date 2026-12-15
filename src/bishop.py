@@ -13,4 +13,4 @@ def bishop_position(xy):
     m[x][y] = 'B'
     for i in range(8):
         print(*m[i])
-bishop_position('c5')
+bishop_position(input("Enter the bishop's position: "))
