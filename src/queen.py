@@ -4,9 +4,8 @@ def queen_position(xy):
     m = [['.']*8 for i in range(8)]
 
     for i in range(8):
-        for j in range(8):
-            if i == x or j == y:
-                m[i][j] = '*'   
+        m[i][y] = '*'
+        m[x][i] = '*'
         if x >= i and y >= i:
             m[x-i][y-i] = '*'
         if x+i <= 7 and y+i <= 7:
